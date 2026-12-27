@@ -1,0 +1,11 @@
+# Runtime files of the loader
+/loader.log
+/_backups/
+/dist/
+/publish/
+
+# User mods and local caches
+/Inbox/*
+!/Inbox/readme.txt
+*.pyc
+node_modules/
